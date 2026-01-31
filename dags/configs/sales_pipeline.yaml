@@ -1,0 +1,11 @@
+project_id: "your-project-id"
+table_name: "sales_data"
+bronze_dataset: "mesh_bronze"
+silver_dataset: "mesh_silver"
+gold_dataset: "mesh_gold"
+source_table: "mesh_bronze.source_sales_mock"
+schedule: "@daily"
+pii_columns:
+  - "customer_email"
+  - "credit_card"
+dataflow_job_name: "sales-to-gold-transform"

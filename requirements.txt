@@ -1,0 +1,7 @@
+apache-beam[gcp]
+apache-airflow-providers-apache-beam
+google-cloud-bigquery
+google-cloud-storage
+google-cloud-secret-manager
+PyYAML
+pytest
