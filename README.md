@@ -1,4 +1,4 @@
-# Expert GCP Data Engineering: Enterprise Mesh Orchestrator (Dataflow + BQ)
+# GCP Data Engineering: Enterprise Mesh Orchestrator
 
 This project provides a production-grade, configuration-driven data orchestration framework built on **Google Cloud Composer (Airflow 2.x)**. It integrates **Cloud Dataflow**, **BigQuery**, and **Secret Manager**.
 
@@ -51,7 +51,7 @@ To implement a **Medallion Architecture** using Cloud Composer and Dataflow that
 └── requirements.txt               # Dependencies for Composer
 ```
 
-## Execution Steps (Start to End)
+## Execution Steps
 
 ### Phase 1: Preparation
 1.  **Open Cloud Shell**: Click the terminal icon in the top right of the console.
